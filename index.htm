@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>hotel</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg bg-white bg-opacity-75">
+        <div class="container">
+          <a class="navbar-brand my-2" href="#">
+            <img src="img/logo .png" class="my-3 my-lg-0" alt="logo" />
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+            <ul class="navbar-nav nav-underline redline me-auto mb-2 mx-lg-auto mb-lg-0 fs-5 fw-semibold">
+                <li class="nav-item">
+                    <a class="nav-link active link-dark" aria-current="page" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link link-dark" href="#">About us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link link-dark" href="#">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link link-dark" href="#">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link link-dark" href="#">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link link-dark" href="#">Contact</a>
+                </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <section id="carouselExampleDark" class="carousel carousel-dark slide  position-relative">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="10000">
+          <img src="img/banner1.jpg" class="d-block w-100 vh-100 object-fit-cover" alt="banner1" />
+        </div>
+        <div class="carousel-item" data-bs-interval="2000">
+          <img src="img/banner2.jpg" class="d-block w-100 vh-100 object-fit-cover" alt="banner2" />
+        </div>
+        <div class="carousel-item">
+          <img src="img/banner3.jpg" class="d-block w-100 vh-100 object-fit-cover" alt="banner3" />
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+        <span></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+        <span></span>
+      </button>
+      <div class="container position-absolute  book">
+        <h3 class="text-center mb-4 text-white fw-bold">BOOK A ROOM ONLINE</h3>
+        <form>
+            <div class="mb-3">
+                <label for="arrivalDate" class="form-label text-white">Arrival</label>
+                <input type="date" class="form-control custom-date-input" id="arrivalDate">
+            </div>
+            <div class="mb-4">
+                <label for="departureDate" class="form-label text-white my-3">Departure</label>
+                <input type="date" class="form-control custom-date-input" id="departureDate">
+            </div>
+            <div class="text-center mt-4">
+                <button type="submit" class="btn btn-light rounded-pill w-50 btn-outline-danger">Book Now</button>
+            </div>
+        </form>
+      </div>
+    </section>
+    <section id="about ">     
+      <div class="container py-5">
+        <div class="row gx-3">
+          <div class="col-lg-6 my-4">
+            <div class="abouttitle">
+              <span class="top"></span>
+              <h1 class="fw-bold">About</h1>
+              <span class="btm"></span>
+            </div>
+            <p class="fs-5 text-dark-emphasis">The passage experienced a surge in popularity during the 1960s when Letraset used it on their dry-transfer sheets, and again during the 90s as desktop publishers bundled the text with their software. Today it's seen all around the web; on templates, websites, and stock designs. Use our generator to get your own, or read on for the authoritative history of lorem ipsum.</p>
+                <button type="submit" class="btn text-white btn-dark btn-outline-danger rounded-pill  p-3 fw-medium">Read more</button>
+          </div>
+          <div class="col-lg-6 otaq">
+            <img src="img/about.png" class="img-thumbnail" alt="about" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="bg-secondary-subtle my-3">
+      <div class="abouttitle text-center">
+        <span class="top2"></span>
+        <h1 class="fw-bold">OUR ROOM</h1>
+        <span class="btm2"></span>
+        <p class="fw-semibold">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente, nulla.</p>
+      </div>
+      <div class="container">
+        <div class="row row-cols-1 row-cols-md-3 g-4 pb-3">
+          <div class="col">
+            <div class="card otaq">
+              <img src="img/room1.jpg" class="card-img-top" alt="otaq1" />
+              <div class="card-body text-center"> 
+                <h5 class="card-title fw-medium fs-3">Bed Room</h5>
+                <p class="card-text text-dark-emphasis fw-medium">If you are going to use a passage of Lorem Ipsum, you need to be sure there</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card otaq">
+              <img src="img/room2.jpg" class="card-img-top" alt="otaq2" />
+              <div class="card-body text-center">
+                <h5 class="card-title fw-medium fs-3">Bed Room</h5>
+                <p class="card-text text-dark-emphasis fw-medium">If you are going to use a passage of Lorem Ipsum, you need to be sure there</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card otaq">
+              <img src="img/room3.jpg" class="card-img-top" alt="otaq3" />
+              <div class="card-body text-center">
+                <h5 class="card-title fw-medium fs-3">Bed Room</h5>
+                <p class="card-text text-dark-emphasis fw-medium">If you are going to use a passage of Lorem Ipsum, you need to be sure there</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card otaq">
+              <img src="img/room4.jpg" class="card-img-top" alt="otaq4" />
+              <div class="card-body text-center">
+                <h5 class="card-title fw-medium fs-3">Bed Room</h5>
+                <p class="card-text text-dark-emphasis fw-medium">If you are going to use a passage of Lorem Ipsum, you need to be sure there</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card otaq">
+              <img src="img/room5.jpg" class="card-img-top" alt="otaq5" />
+              <div class="card-body text-center">
+                <h5 class="card-title fw-medium fs-3">Bed Room</h5>
+                <p class="card-text text-dark-emphasis fw-medium">If you are going to use a passage of Lorem Ipsum, you need to be sure there</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card otaq">
+              <img src="img/room6.jpg" class="card-img-top" alt="otaq6" />
+              <div class="card-body text-center">
+                <h5 class="card-title fw-medium fs-3">Bed Room</h5>
+                <p class="card-text text-dark-emphasis fw-medium">If you are going to use a passage of Lorem Ipsum, you need to be sure there</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="my-5">
+      <div class="text-center">
+        <h1 class="fw-bold">GALLERY</h1>
+      </div>
+      <div class="container">
+        <div class="row row-cols-1 row-cols-md-4 g-4">
+          <div class="col">
+            <div class="card otaq">
+              <img src="img/gallery1.jpg" class="card-img-top" alt="otaq1" />
+            </div>
+          </div>
+          <div class="col">
+            <div class="card otaq">
+              <img src="img/gallery2.jpg" class="card-img-top" alt="otaq2" />
+            </div>
+          </div>
+          <div class="col">
+            <div class="card otaq">
+              <img src="img/gallery3.jpg" class="card-img-top" alt="otaq3" />
+            </div>
+          </div>
+          <div class="col">
+            <div class="card otaq">
+              <img src="img/gallery4.jpg" class="card-img-top" alt="otaq4" />
+            </div>
+          </div>
+          <div class="col">
+            <div class="card otaq">
+              <img src="img/gallery5.jpg" class="card-img-top" alt="otaq5" />
+            </div>
+          </div>
+          <div class="col">
+            <div class="card otaq">
+              <img src="img/gallery6.jpg" class="card-img-top" alt="otaq6" />
+            </div>
+          </div>
+          <div class="col">
+            <div class="card otaq">
+              <img src="img/gallery7.jpg" class="card-img-top" alt="otaq7" />
+            </div>
+          </div>
+          <div class="col">
+           <div class="card otaq">
+             <img src="img/gallery8.jpg" class="card-img-top" alt="otaq8" />
+           </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="blog my-3">
+      <div class="text-white text-center pt-5">
+        <h1 class="fw-bold">BLOG</h1>
+        <p class="fw-semibold">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente, nulla.</p>
+      </div>
+      <div class="container">
+        <div class="row row-cols-1 row-cols-md-3 g-4 pb-3">
+          <div class="col">
+            <div class="card otaq">
+              <img src="img/blog1.jpg" class="card-img-top" alt="otaq1" />
+              <div class="card-body px-5"> 
+                <h5 class="card-title fw-medium fs-3">Bed Room</h5>
+                <span class="text-danger fw-bold">The standard chunk</span>
+                <p class="card-text text-dark-emphasis fw-medium">If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum generatorsIf you are</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card otaq">
+              <img src="img/blog2.jpg" class="card-img-top" alt="otaq2" />
+              <div class="card-body px-5">
+                <h5 class="card-title fw-medium fs-3">Bed Room</h5>
+                <span class="text-danger fw-bold">The standard chunk</span>
+                <p class="card-text text-dark-emphasis fw-medium">If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum generatorsIf you are</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card otaq">
+              <img src="img/blog3.jpg" class="card-img-top" alt="otaq3" />
+              <div class="card-body px-5">
+                <h5 class="card-title fw-medium fs-3">Bed Room</h5>
+                <span class="text-danger fw-bold">The standard chunk</span>
+                <p class="card-text text-dark-emphasis fw-medium">If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum generatorsIf you are</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="my-5">
+      <div class="abouttitle text-center">
+        <span class="top2"></span>
+        <h1 class="fw-bold">CONTACT US</h1>
+        <span class="btm2"></span>
+      </div>
+      <div class="container text-center">
+        <div class="row row-cols-1 row-cols-md-2">
+          <div class="col">
+            <form>
+              <div>
+                <input type="text" class="form-control  mb-3 shadow  bg-body-tertiary rounded" placeholder="Name" />
+                <input type="number" class="form-control mb-3 shadow  bg-body-tertiary rounded" placeholder="Phone Number" />
+                <input type="email" class="form-control mb-3 shadow  bg-body-tertiary rounded" placeholder="Enter email" />
+                <textarea class="form-control mb-3 shadow  bg-body-tertiary rounded" rows="5" placeholder="Message"></textarea>
+                <div class="text-start">
+                  <button type="submit" class="btn text-white btn-dark btn-outline-danger rounded-pill mb-3 p-2 px-5 fw-medium ">SEND</button>
+                 </div>
+              </div>
+            </form>
+          </div>
+          <div class="col">
+            <iframe src="https://www.google.com/maps/embed/v1/place?key=AIzaSyA0s1a7phLN0iaD6-UE7m4qP-z21pH0eSc&amp;q=Eiffel+Tower+Paris+France" width="600" height="400" frameborder="0" style="border:0; width: 100%;" allowfullscreen=""></iframe>
+          </div>
+      </div>
+    </section>
+    <section class="bg-dark bg-gradient pt-3 border-bottom border-4 border-danger ">
+      <div class="container text-center">
+        <div class="row row-cols-1 row-cols-md-3">
+          <div class="col">
+            <ul class="text-white text-start">
+              <span class="border-bottom border-4 border-danger fs-2">Contact US</span>
+              <li class="list-group-item py-3"><i class="fa-solid fa-location-dot"></i>Address</li>
+              <li class="list-group-item pb-3"><i class="fa-solid fa-mobile-screen-button"></i>+01 1234569540</li>
+              <li class="list-group-item"><i class="fa-solid fa-envelope"></i>demo@gmail.com</li>
+            </ul>
+          </div>
+          <div class="col">
+            <ul class="text-white  fw-medium text-start redline2">
+              <span class="border-bottom border-4 border-danger fs-2">Menu Link</span>
+              <li class="list-group-item pb-2 pt-3"><a href="" class="link-light">Home</a></li>
+              <li class="list-group-item pb-2"><a href="" class="link-light">About</a></li>
+              <li class="list-group-item pb-2"><a href="" class="link-light">Our room</a></li>
+              <li class="list-group-item pb-2"><a href="" class="link-light">Gallery</a></li>
+              <li class="list-group-item pb-2"><a href="" class="link-light">Blog</a></li>
+              <li class="list-group-item pb-2"><a href="" class="link-light">Contact Us</a></li>
+            </ul>
+          </div> 
+          <div class="col">
+            <div class="text-start ms-4">
+              <span class="border-bottom border-4 border-danger fs-2 fw-medium text-white">News letter</span>
+              <input type="email" class="form-control my-3 shadow p-2 bg-body-tertiary" placeholder="Enter your email" />
+              <button type="submit" class="btn btn-light fw-medium p-2  btn-outline-danger">SUBSCRIBE</button>
+              <ul class="my-2 redline2 fs-3">            
+                <li class="d-inline me-3"><a href="" class="link-light"><i class="fa-brands fa-facebook-f"></i></a></li>
+                <li class="d-inline me-3"><a href="" class="link-light"><i class="fa-brands fa-twitter"></i></a></li>
+                <li class="d-inline me-3"><a href="" class="link-light"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                <li class="d-inline me-3"><a href="" class="link-light"><i class="fa-brands fa-youtube"></i></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="text-center mt-3 fw-medium fs-5 border-bottom border-4 border-danger ">
+      <p>© 2019 All Rights Reserved. Design by Free Html Templates</p>
+      <p>Distributed by ThemeWagon</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

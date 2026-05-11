@@ -1,0 +1,39 @@
+.redline a:hover{
+    color: red !important;
+    border-bottom-color: red!important;}
+.redline2 a{text-decoration: none!important;}
+.redline2 a:hover{color: red!important;}
+.active{border-bottom-color:red!important;}
+.book{
+    top: 100px;
+    background-color: black;
+    border-left: 5px solid red;
+    opacity: .8;
+    padding: 20px;
+}
+.otaq{overflow: hidden;}
+.otaq img{transition: all .5s;}
+.otaq img:hover{transform: scale(1.1);
+cursor: pointer;}
+.blog{background: url(img/blog_bg.jpg);}
+.redline2{list-style: none;}
+@media screen and (min-width: 768px) {
+    .book{width: 30%;
+        left: 10%;}
+    .abouttitle{position: relative;}
+    .abouttitle .top ,.btm,.top2,.btm2{
+        background: lime;
+        display: block;
+        width: 20px;
+        height: 5px;
+        transform: rotate(-30deg);
+        position: absolute;
+    }
+    .top{top: 2px;
+        left: -4px;}
+    .btm{top: 45px;
+        left: 100px;}
+    .top2{left: 42%;}
+    .btm2{left: 57%;
+          bottom: 30px;}
+}
